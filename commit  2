@@ -1,0 +1,19 @@
+# Commit 6
+git add js/products.js
+git commit -m "Add Hot Wheels product data"
+
+# Commit 7
+git add js/script.js
+git commit -m "Implement shopping cart functionality"
+
+# Commit 8
+git add js/script.js
+git commit -m "Add wishlist functionality"
+
+# Commit 9
+git add js/script.js
+git commit -m "Implement product search filtering and sorting"
+
+# Commit 10
+git add .
+git commit -m "Complete form validation and final improvements"
